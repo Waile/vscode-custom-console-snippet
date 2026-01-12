@@ -1,0 +1,10 @@
+{
+	"Smart console log with file and line": {
+	  "prefix": "log",
+	  "body": [
+		"console.log('${1} in line ${TM_LINE_NUMBER} in ${TM_FILENAME}', JSON.stringify(${1}, null, 2));"
+	  ],
+	  "description": "Logs variable with file name, line number, and pretty JSON (JS/TS/JSX/TSX)"
+	}
+  }
+  
